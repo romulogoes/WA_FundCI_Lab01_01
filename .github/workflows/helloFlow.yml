@@ -1,7 +1,6 @@
 name: Hello Flow
 on:
-  schedule:
-    - cron: '2-59/5 * * * *'
+  push
 jobs:
   first-job:
     runs-on: ubuntu-latest
